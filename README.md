@@ -5,6 +5,18 @@ At first, this book was just a set of notes for me to refer back to. But then it
 
 So here's what I've got: a book inspired by Jon's marathon sessions, condensed into a compact format for the rest of us. It's for anyone who prefers reading and doing over watching.
 
+### Before you start
+
+You should be comfortable building a Rust project with Cargo, borrowing byte
+slices, and handling errors with `Result` and `?`. Familiarity with IP addresses,
+ports, and the difference between a client and a server will help. The chapters
+walk through packet parsing and the TCP state machine as you go.
+
+You can read along on any platform. To run the examples that use a TUN
+interface, use Linux with access to `/dev/net/tun`. The separate
+[code companion](code/README.md) declares Rust 1.74 as its minimum version
+in [Cargo.toml](code/Cargo.toml).
+
 ### What Are We Building?
 In this book, we embark on a  journey to build a user space TCP stack in Rust, grounded in the specifications of [RFC 793](https://www.rfc-editor.org/rfc/rfc793). The TCP stack is an implementation that lives entirely in user space, as opposed to being part of the operating system kernel. This choice offers us an opportunity to understand and tinker with network programming without delving into kernel development.
 
